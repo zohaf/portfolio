@@ -95,9 +95,16 @@ a:hover,
 }
 
 /* Dawn sky: palette A (Horizon), Haze treatment. Source: ../design/ */
+/* Sized to the large viewport (100lvh: phone toolbars collapsed), anchored at the top, so the sky still
+   reaches the bottom of the screen after mobile Safari shrinks its toolbar on scroll. With inset: 0 it
+   kept the small-viewport height and left a white band below it. */
 .sky {
   position: fixed;
-  inset: 0;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 100vh;
+  height: 100lvh;
   overflow: hidden;
   z-index: 0;
 }

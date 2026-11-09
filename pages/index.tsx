@@ -129,6 +129,7 @@ const Home: NextPage = () => {
   const canvas = useRef<HTMLCanvasElement>(null);
   const grain = useRef<HTMLDivElement>(null);
   const cols = useRef<HTMLElement>(null);
+  const sky = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     let fh = 0;
@@ -142,9 +143,10 @@ const Home: NextPage = () => {
     };
 
     const draw = () => {
-      if (!defs.current || !strip.current || !paint.current || !canvas.current || !cols.current) return;
+      if (!defs.current || !strip.current || !paint.current || !canvas.current || !cols.current || !sky.current) return;
       fw = window.innerWidth;
-      fh = window.innerHeight;
+      // the sky's own height (100lvh), not innerHeight, which on phones excludes the expanded toolbars
+      fh = sky.current.clientHeight;
       const pad = Math.round(fh * 0.08);
       defs.current.innerHTML = hazeFilter("haze", fh / 900) + GRAIN_FILTER;
       strip.current.style.height = `${S * fh}px`;
@@ -165,8 +167,8 @@ const Home: NextPage = () => {
     draw();
     let timer: ReturnType<typeof setTimeout>;
     const onResize = () => {
-      // ignore small height changes from mobile browser bars showing and hiding
-      if (window.innerWidth === fw && Math.abs(window.innerHeight - fh) < 120) return;
+      // the sky is 100lvh, so mobile toolbars showing and hiding don't change its height
+      if (window.innerWidth === fw && sky.current?.clientHeight === fh) return;
       clearTimeout(timer);
       timer = setTimeout(draw, 200);
     };
@@ -184,7 +186,7 @@ const Home: NextPage = () => {
       <svg width="0" height="0" style={{ position: "absolute" }} aria-hidden="true">
         <defs ref={defs} />
       </svg>
-      <div className="sky" aria-hidden="true">
+      <div className="sky" ref={sky} aria-hidden="true">
         <div className="strip" ref={strip}>
           <div className="paint" ref={paint}>
             <canvas ref={canvas} />
