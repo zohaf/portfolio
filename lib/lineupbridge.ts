@@ -2,7 +2,7 @@
 // (pages/lineupbridge.tsx). Wording agreed in ~/Projects/interviews/profile/website.md (2026-11-02).
 
 export const LB_LINKS = {
-  live: "https://www.lineupbridge.com",
+  // live app removed 2026-12-19: the marketplace no longer loads (founder disconnected the domain)
   github: "https://github.com/zohaf/lineup-bridge",
   figma: "https://www.figma.com/design/uUt1bfNw7imHngWi1QFXGJ"
   // storybook: add once deployed
@@ -21,7 +21,7 @@ export const LB_AREAS = [
   {
     title: "Design engineering",
     text:
-      "Defined the brand identity with the founder, then the user flows and the interface. Started with a light design system, documented in the code and kept in step with the design file, so it can keep changing as user data and the product evolve."
+      "Defined the brand identity with the founder and mapped the user flows. Designed the interface in code, on a light design system documented in the repository; the code is the source of truth, so the design can keep changing as user data and the product evolve."
   },
   {
     title: "Engineering",

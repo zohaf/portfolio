@@ -5,22 +5,22 @@ import { useEffect, useRef, useState } from "react";
 import { LB_LINKS, LB_SUMMARY } from "../lib/lineupbridge";
 import External from "../components/External";
 
-// Landing concepts in the order they were explored. Screenshots of the prototype pages, 1440 × 900.
+// Landing concepts: Speaker grille first (Zoha, 2026-12-19), then Orange light and the final page. Screenshots of the prototype pages, 1440 × 900.
 const CONCEPTS = [
-  {
-    src: "/lineupbridge/concept-orange.jpg",
-    title: "Orange light",
-    text: "Booking a DJ framed as an experience: warm stage light on the sides of the hero, for space, light and music together.",
-  },
   {
     src: "/lineupbridge/concept-dots.jpg",
     title: "Speaker grille",
     text: "Away from atmosphere and back to the music. A speaker-grille dot pattern appears under the cursor; the rest of the page stays plain and professional.",
   },
   {
+    src: "/lineupbridge/concept-orange.jpg",
+    title: "Orange light",
+    text: "Booking a DJ framed as an experience: warm stage light on the sides of the hero, for space, light and music together.",
+  },
+  {
     src: "/lineupbridge/concept-final.jpg",
     title: "Final",
-    text: "The black hero from the speaker-grille concept with the founder's LineupBridge wordmark. Live at lineupbridge.com.",
+    text: "The black hero from the speaker-grille concept with the founder's LineupBridge wordmark.",
   },
 ];
 
@@ -130,7 +130,6 @@ const LineupBridge: NextPage = () => (
             Product Engineer. The only engineer, designer and product person, working with the founder.
           </p>
           <div className="cs-links">
-            <External href={LB_LINKS.live}>Live app</External>
             <External href={LB_LINKS.github}>GitHub</External>
             <External href={LB_LINKS.figma}>Figma</External>
           </div>

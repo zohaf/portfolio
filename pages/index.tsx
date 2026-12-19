@@ -68,7 +68,7 @@ const TIMELINE: {
     areas: [
       {
         title: "Product",
-        text: "Set up event tracking and experiments so that UI and feature releases came from what users say and do. Took the onboarding from prototype to build to release.",
+        text: "Set up event tracking and experiments so that UI and feature releases came from what users say and do. Built the dashboards where all engineering teams read their experiment results; the main decision was the information hierarchy: what to triage first, and what needs domain knowledge to read. Took the onboarding from prototype to build, and tested it against no onboarding before the team invested further.",
       },
       {
         title: "Design engineering",
@@ -76,7 +76,7 @@ const TIMELINE: {
       },
       {
         title: "Engineering",
-        text: "Defined and owned an internal platform in a monorepo, linked to the main application, that automates operational workflows for customers and support teams. Owned releases end to end, including fixes on the frontend and backend in production.",
+        text: "Defined and owned an internal platform in a monorepo, linked to the main application, that automates refund handling for customers and the support team. Owned releases end to end, including fixes on the frontend and backend in production.",
       },
     ],
   },
@@ -88,7 +88,7 @@ const TIMELINE: {
     areas: [
       {
         title: "Product",
-        text: "Worked with product, design and data on user journeys, iterating from analytics, which contributed to fewer drop-offs on targeted flows.",
+        text: "Set up user behaviour tracking with product for the new application: funnels for acquisition and retention, and experiments that found bottlenecks and reduced drop-off on the targeted flows. Ran the product, design and engineering syncs where priorities and trade-offs were agreed before build.",
       },
       {
         title: "Design engineering",
@@ -96,7 +96,7 @@ const TIMELINE: {
       },
       {
         title: "Engineering",
-        text: "Moved a high-traffic legacy application to React, TypeScript and Next.js step by step, without disrupting production, and later to the App Router.",
+        text: "Migrated a PHP application used by 20,000+ photography businesses to React, TypeScript and Next.js step by step while it stayed live, and later to the App Router.",
       },
     ],
   },
@@ -108,7 +108,7 @@ const TIMELINE: {
     areas: [
       {
         title: "Product",
-        text: "Worked with product and design to turn changing requirements into responsive interfaces from the product’s early stages.",
+        text: "In the product’s early stages, I spoke with users and went to real estate industry events to understand the market. We tested ideas as small features in team hackathons, shipped them fast and checked them with users in production.",
       },
       {
         title: "Design engineering",
@@ -202,7 +202,7 @@ const Home: NextPage = () => {
             <h1 className="big">I’m Zoha, a product engineer.</h1>
             {/* Order: latest work → what I'm exploring → the person. Company names live in the timeline. */}
             <p>
-              Most recently, I delivered <External href="https://www.lineupbridge.com">LineupBridge</External>, a
+              Most recently, I delivered LineupBridge, a
               booking marketplace for DJs, shaping an open brief into an MVP as the only product, design and
               engineering person.
             </p>
@@ -286,7 +286,6 @@ const Home: NextPage = () => {
                         <Link href="/lineupbridge">
                           <a>Case study</a>
                         </Link>
-                        <External href={LB_LINKS.live}>Live app</External>
                         <External href={LB_LINKS.github}>GitHub</External>
                       </div>
                     )}
